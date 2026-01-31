@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- Carousel -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://media.licdn.com/dms/image/v2/C5112AQGWtnit9yUoew/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1520248868763?e=2147483647&v=beta&t=0OQErVpox-nOKh32_PL_EtFVkOeUg9Bbz1am6gEGbhs" class="d-block w-100" alt="Tech Image">
+      <div class="carousel-caption d-none d-md-block">
+        <p>Technology-related classes, drop-in workshops, and group projects for young adults. Everyone is welcome and all classes are free.</p>
+        <button type="button" class="btn btn-light btn-lg">View Class Catalog</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Cards Section -->
+ <center>
+<div class="container my-4">
+  <div class="row g-5">
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://images.prismic.io/xometry-marketing/ed3de4f2-14eb-41d4-94e6-b60f2dd95621_3d-printing-machine-operation-rapid-prototype.jpg?auto=compress%2Cformat&rect=96%2C0%2C668%2C668&w=486&h=486&fit=max" class="card-img-top" alt="3D Printing">
+        <div class="card-body">
+          <h5 class="card-title">3D Printing</h5>
+          <p class="card-text">Take an introductory course to learn the basics or use our printers for your own projects.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://cdn.prod.website-files.com/65a1b21a5fcbab501a6f2d5c/67c9df6daa2103711bbf29f2_future-webdesign.jpg" class="card-img-top" alt="3D Printing">
+        <div class="card-body">
+          <h5 class="card-title">Web Development</h5>
+          <p class="card-text">You'll learn how to build your own website using HTML, CSS, and Javascript.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://www.stemrobo.com/wp-content/uploads/2024/01/blog-24.jpg" class="card-img-top" alt="3D Printing">
+        <div class="card-body">
+          <h5 class="card-title">Robotics</h5>
+          <p class="card-text">Learn how to design, build, code and test a robot. We have our own team too!</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://cdn.prod.website-files.com/5b651f8b5fc94c4e27470a81/622227fd2ce3cc0455a88166_blog-gamedev-fullsize.png" class="card-img-top" alt="3D Printing">
+        <div class="card-body">
+          <h5 class="card-title">Game Development</h5>
+          <p class="card-text">Start your journey toward making your own video game. Our courses cover design, graphics, coding and testing.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://www.lantrotech.com/website-content/wp-content/uploads/2023/11/AutoCAD-software-for-engineering-at-LantroTech.png" class="card-img-top" alt="3D Printing">
+        <div class="card-body">
+          <h5 class="card-title">Computer-Aided Design (CAD)</h5>
+          <p class="card-text">Learn how to model objects in 3D. These classes are especially beneficial when paired with 3D printing or robotics.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img src="https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_9000,w_1200,f_auto,q_auto/8103728/104160_544287.png" class="card-img-top" alt="3D Printing">
+        <div class="card-body">
+          <h5 class="card-title">Digital Media</h5>
+          <p class="card-text">These classes include photo/video editing, digital illustration, digital music creation, and online streaming.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--Paragraph Section -->
+<br><br>
+<div class="container">
+<div class="text-center mt-5 px-5">
+  <h1>What is Tech Workshop?</h1>
+  <p>Tech Workshop is a Michigan-based nonprofit with one goal — to provide young adults with technology-related educational experiences in an effort to promote learning, innovation, and teamwork.</p>
+
+  <p>In our local community, we saw many young adults with a true interest in technology, but they lacked the tools and guidance to pursue these interests. Many of these children attend smaller schools or are homeschooled. They need a safe, supportive environment where they can develop technical skills and critical thinking.</p>
+
+  <p><strong style="color: grey;">All classes are free!</strong> Parents/guardians can get started today by <a href="#" style="color: orange; text-decoration: underline;">registering</a> and then signing their children up for classes.</p>
+</div>
+</div>
+<!--Students and Parents Review Section -->
+<div class="text-center mt-5 px-5">
+  <h1>What Our Students and Parents Have to Say</h1>
+</div>
+<div class="container my-4">
+  <div class="row g-4">
+    <!-- Review Card 1 -->
+    <div class="col-md-6">
+      <div class="card h-100 p-4">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y" class="review-profile me-3" alt="Profile">
+          <div>
+            <h5 class="mb-0">Sarah Johnson</h5>
+            <small class="text-muted">Parent</small>
+          </div>
+        </div>
+        <p class="card-text">"My son has learned so much from the robotics classes. The instructors are patient and knowledgeable. Highly recommend!"</p>
+      </div>
+    </div>
+    <!-- Review Card 2 -->
+    <div class="col-md-6">
+      <div class="card h-100 p-4">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y" class="review-profile me-3" alt="Profile">
+          <div>
+            <h5 class="mb-0">Michael Chen</h5>
+            <small class="text-muted">Student</small>
+          </div>
+        </div>
+        <p class="card-text">"I always wanted to learn game development and Tech Workshop made it possible. Now I'm working on my own video game!"</p>
+      </div>
+    </div>
+    <!-- Review Card 3 -->
+    <div class="col-md-6">
+      <div class="card h-100 p-4">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y" class="review-profile me-3" alt="Profile">
+          <div>
+            <h5 class="mb-0">Emily Rodriguez</h5>
+            <small class="text-muted">Parent</small>
+          </div>
+        </div>
+        <p class="card-text">"The fact that all classes are free is amazing. My daughter loves the 3D printing classes and has made some incredible projects."</p>
+      </div>
+    </div>
+    <!-- Review Card 4 -->
+    <div class="col-md-6">
+      <div class="card h-100 p-4">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y" class="review-profile me-3" alt="Profile">
+          <div>
+            <h5 class="mb-0">James Williams</h5>
+            <small class="text-muted">Student</small>
+          </div>
+        </div>
+        <p class="card-text">"Web development classes here taught me skills I use every day. The supportive environment made learning so much easier."</p>
+      </div>
+    </div>
+  </div>
+</div>
+ </center>
+
+<!-- Footer Section -->
+<footer class="bg-dark text-white mt-5 py-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <h5>Tech Workshop</h5>
+        <p>Empowering young adults through technology education. Free classes for everyone.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Classes</a></li>
+          <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Contact Us</h5>
+        <p>Email: info@techworkshop.org</p>
+        <p>Phone: (555) 123-4567</p>
+        <p>Location: Michigan, USA</p>
+      </div>
+    </div>
+    <hr class="bg-white">
+    <div class="text-center">
+      <p class="mb-0">&copy; 2026 Tech Workshop. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
